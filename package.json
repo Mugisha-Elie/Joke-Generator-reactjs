@@ -5,9 +5,9 @@
   "homepage": "https://Mugisha-Elie.github.io/Joke-Generator-reactjs",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "predeploy": "npm run build", 
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
